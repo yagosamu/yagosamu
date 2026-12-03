@@ -2,7 +2,7 @@
 
 I build AI-powered SaaS products, backend systems, and automation workflows that turn messy documents, business rules, and operational data into useful software.
 
-I'm an AI Engineer and Python Developer with 5+ years building backend systems and, since 2024, production AI platforms with LLMs, RAG, OCR, agents, and retrieval workflows. My work is focused on practical AI: systems that connect to real data, call tools, validate outputs, track cost and latency, and create measurable business impact.
+I'm an AI Engineer and Python Developer with 5 years building backend systems and, since 2024, production AI platforms with LLMs, RAG, OCR, agents, and retrieval workflows. My work is focused on practical AI: systems that connect to real data, call tools, validate outputs, track cost and latency, and create measurable business impact.
 
 Recently, I've been building AI-native products for customs compliance, legal automation, WhatsApp assistants, and agentic analytics. I enjoy working end to end: from architecture and data modeling to backend APIs, retrieval pipelines, evaluation, observability, and deployment.
 
